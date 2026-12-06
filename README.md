@@ -92,7 +92,7 @@ Writes your git commit messages from the diff using free LLM APIs — Groq, Gemi
 | 2025 | Founder, host & speaker — weekly developer meetup grown to 100+ members | CodeSphere · Seoul |
 | 2023 – 2025 | ML engineer, training data & pipelines — automated CV data infrastructure, early LLM-assisted labeling, MLflow + Docker as team practice | Far Island Corporation · South Korea |
 | 2023 – 2025 | Software engineer & data researcher — NLP and CV data pipelines | Robotics & AI Lab, Sejong University · Seoul |
-| 2022 – 2025 | Computer Science & Engineering (not completed) | Sejong University · Seoul |
+| 2022 – 2025 | Computer Science & Engineering | Sejong University · Seoul |
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
