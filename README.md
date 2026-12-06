@@ -18,12 +18,12 @@ whoami:
   role:      Full-stack AI engineer · end-to-end developer
   based_in:  Tashkent, Uzbekistan  # previously Seoul, South Korea
   stack:     model → agent → API → UI → CI/CD → k8s → monitoring
-  teaches:   AI/ML — Lead Mentor, World Bank × IT Park  # 80 trained, 20+ hired
-  founded:   CodeSphere — tech & startup community
+  teaches:   AI/ML — World Bank × IT Park · IT Academy · Ustudy  # 160+ students
+  founded:   CodeSphere — 100+ member developer meetup in Seoul
   open_to:   full-stack AI · ML / MLOps engineering roles
 ```
 
-<img src="assets/endtoend.svg" width="100%" alt="End to end — UI, API, agent, models and data, with observability above and the platform below. 88K production calls traced, 65% hidden failure rate exposed, 5 releases gated by evals, 80 engineers mentored and 20+ hired." />
+<img src="assets/endtoend.svg" width="100%" alt="End to end — UI, API, agent, models and data, with observability above and the platform below. Uncovered 39× error under-reporting, analyzed 1.29M production records, distilled 1.5M raw logs into a 3.3K-row fine-tuning set, trained 160+ students in AI/ML." />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -86,12 +86,12 @@ Writes your git commit messages from the diff using free LLM APIs — Groq, Gemi
 
 | When | What | Where |
 |:--|:--|:--|
-| **now** | Lead AI/ML Mentor — *Uzbekistan Digital Inclusion*: 80 trained, 20+ now employed | World Bank × IT Park |
-| **now** | AI/ML mentor | IT Academy |
-| 2026 | DevOps / MLOps engineer — end-to-end tracing that exposed a hidden billing failure (65% of calls failing behind green dashboards), regression gates for 5 releases, self-hosted GPU inference (vLLM, LiteLLM), built **CallPilot** voice + chat agent | AI Lab · Telecom Soft / Uztelecom |
-| 2025 → | Founder | CodeSphere · tech & startup community |
-| 2024 – 2025 | DevOps / MLOps engineer — Python data pipelines, Dockerized models, MLflow tracking | Far Island Corporation · South Korea |
-| 2023 – 2025 | Software engineer | Robotics & AI Lab, Sejong University · Seoul |
+| **now** | Lead Mentor, AI/ML track — *Uzbekistan Digital Inclusion*: 246-hour curriculum, ~80 learners, 20+ placed in industry roles | World Bank × IT Park |
+| **now** | AI/ML mentor | IT Academy · Ustudy |
+| 2026 | AI/ML engineer — LLMOps, evaluation & data platforms for a production agent platform (3.7M messages, 1.5M gateway logs). Observability audit found 4 causes hiding errors **39×**; analysis of 1.29M records proved an 89–95% true success rate and stopped a needless rebuild; distilled 1.5M logs into the canonical 3.3K-row fine-tuning set; 5-stage LLM-eval pipeline with judge failover; built **CallPilot**, a voice + chat agent doing a real operator's job | Uztelecom AI Lab · TelecomSoft |
+| 2025 | Founder, host & speaker — weekly developer meetup grown to 100+ members | CodeSphere · Seoul |
+| 2023 – 2025 | ML engineer, training data & pipelines — automated CV data infrastructure, early LLM-assisted labeling, MLflow + Docker as team practice | Far Island Corporation · South Korea |
+| 2023 – 2025 | Software engineer & data researcher — NLP and CV data pipelines | Robotics & AI Lab, Sejong University · Seoul |
 | 2022 – 2025 | Computer Science & Engineering (not completed) | Sejong University · Seoul |
 
 <img src="assets/divider.svg" width="100%" alt="" />
