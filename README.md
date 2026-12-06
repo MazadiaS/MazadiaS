@@ -1,63 +1,107 @@
 <div align="center">
 
-# Saidazam Saidov
+<img src="assets/header.svg" width="100%" alt="Saidazam Saidov — full-stack AI engineer, Tashkent" />
 
-**Software Engineer** — ML pipelines, backend systems, and AI products.
-NLP · Computer Vision · Data Engineering
-
-📍 Tashkent, Uzbekistan
-
-[![Email](https://img.shields.io/badge/Email-caidovazam@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:caidovazam@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-saidazam--saidov-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saidazam-saidov/)
-[![Website](https://img.shields.io/badge/Website-saidov.space-222?style=flat-square&logo=safari&logoColor=white)](https://www.saidov.space/)
+<a href="https://www.linkedin.com/in/saidazam-saidov/"><img src="https://img.shields.io/badge/linkedin-saidazam--saidov-2b59c3?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0f17" alt="LinkedIn" /></a>
+<a href="mailto:saidevv.ai@gmail.com"><img src="https://img.shields.io/badge/email-saidevv.ai@gmail.com-d64550?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0f17" alt="Email" /></a>
+<a href="https://www.saidov.space/"><img src="https://img.shields.io/badge/web-saidov.space-2ec4b6?style=for-the-badge&logo=safari&logoColor=white&labelColor=0b0f17" alt="Website" /></a>
 
 </div>
 
----
+<br />
 
-### Experience
+**Full-stack AI engineer.** I take AI products end to end — the model and agents, the API and UI around them, and the Kubernetes, CI/CD and monitoring that keep them alive in production. Then I teach other engineers in Uzbekistan to do the same.
 
-| Role | Company | Period | Location |
-|------|---------|--------|----------|
-| **Founder** | CodeSphere · Tech & Startup Community | Jun 2025 – Present | Seoul, South Korea |
-| **Machine Learning Engineer** | Far Island Corporation Ltd. | Mar 2025 – Nov 2025 | South Korea |
+```yaml
+whoami:
+  name:      Saidazam Saidov
+  role:      Full-stack AI engineer · end-to-end developer
+  based_in:  Tashkent, Uzbekistan  # previously Seoul, South Korea
+  stack:     model → agent → API → UI → CI/CD → k8s → monitoring
+  teaches:   AI/ML — Lead Mentor, World Bank × IT Park  # 80 trained, 20+ hired
+  founded:   CodeSphere — tech & startup community
+  open_to:   full-stack AI · ML / MLOps engineering roles
+```
 
-### Education
+<img src="assets/pipeline.svg" width="100%" alt="How I build LLM systems: user → router → retriever + tools → grader → answer, with a retry loop" />
 
-| Degree | University | Period |
-|--------|-----------|--------|
-| **B.S. Computer Science** | Sejong University | Sep 2022 – Jun 2025 |
+<img src="assets/divider.svg" width="100%" alt="" />
 
----
+### ⟡ Things I've built
 
-### Tech Stack
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Category | Technologies |
-|----------|-------------|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) |
-| **ML / AI** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-121212?style=flat-square&logo=chainlink&logoColor=white) |
-| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) |
-| **Infra** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+**[devops-agent-team](https://github.com/MazadiaS/devops-agent-team)**<br />
+Incident-response system where 6 specialist AI agents triage an outage with autonomous tool calls.<br />
+<sub>`Python` · `FastAPI` · `multi-agent` · `Docker`</sub>
 
----
+</td>
+<td width="50%" valign="top">
 
-### Featured Projects
+**[adaptive-rag-assistant](https://github.com/MazadiaS/adaptive-rag-assistant)**<br />
+LangGraph agent that grades its own evidence, falls back to web search and checks answers for hallucination. Reads images inside PDFs.<br />
+<sub>`LangGraph` · `Gemini Vision` · `RAG`</sub>
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**devops-agent-team**](https://github.com/MazadiaS/devops-agent-team) | AI incident-response system coordinating 6 specialist agents | `Python` |
-| [**gitwit**](https://github.com/MazadiaS/gitwit) | Generates git commit messages via free LLM APIs (Groq, Gemini, Ollama) | `Python` |
-| [**apiwatch**](https://github.com/MazadiaS/-apiwatch) | API monitoring and uptime tracking | `Python` |
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
----
+**[ledger-platform](https://github.com/MazadiaS/ledger-platform)**<br />
+Payments ledger on k3s, from a bare Ubuntu box to zero-downtime deploys: Ansible + Terraform (23 resources), Jenkins pipeline with 13 integration tests and `helm --atomic` auto-rollback, 8 ledger-integrity alerts, Grafana + ELK.<br />
+<sub>`Kubernetes` · `Terraform` · `Jenkins` · `Prometheus`</sub>
 
-### GitHub Stats
+</td>
+<td width="50%" valign="top">
+
+**[ai-freight-matching](https://github.com/MazadiaS/ai-freight-matching)**<br />
+Agent that pairs shipping requests with the nearest available trucks and logs inference latency. One `docker compose up` to run.<br />
+<sub>`Python` · `agents` · `Docker`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[ai-crm-messaging-system](https://github.com/MazadiaS/ai-crm-messaging-system)**<br />
+Full-stack CRM that drafts personalized messages with Claude, routes them through human approval and tracks results.<br />
+<sub>`FastAPI` · `React` · `background jobs`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[gitwit](https://github.com/MazadiaS/gitwit)**<br />
+Writes your git commit messages from the diff using free LLM APIs — Groq, Gemini or a local Ollama.<br />
+<sub>`Python` · `CLI` · `LLMs`</sub>
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+### ⟡ Path
+
+| When | What | Where |
+|:--|:--|:--|
+| **now** | Lead AI/ML Mentor — *Uzbekistan Digital Inclusion*: 80 trained, 20+ now employed | World Bank × IT Park |
+| **now** | AI/ML mentor | IT Academy |
+| 2026 | DevOps / MLOps engineer — end-to-end tracing that exposed a hidden billing failure (65% of calls failing behind green dashboards), regression gates for 5 releases, self-hosted GPU inference (vLLM, LiteLLM), built **CallPilot** voice + chat agent | AI Lab · Telecom Soft / Uztelecom |
+| 2025 → | Founder | CodeSphere · tech & startup community |
+| 2024 – 2025 | DevOps / MLOps engineer — Python data pipelines, Dockerized models, MLflow tracking | Far Island Corporation · South Korea |
+| 2023 – 2025 | Software engineer | Robotics & AI Lab, Sejong University · Seoul |
+| 2022 – 2025 | Computer Science & Engineering (not completed) | Sejong University · Seoul |
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+### ⟡ Toolbox
+
+<img src="assets/skills.svg" width="100%" alt="Skills — Full-stack: FastAPI, REST APIs, React, Node.js, Telegram bots, PostgreSQL · LLM & agents: LangGraph, LangChain, RAG, LLM evals, multi-agent, Langfuse, LiteLLM, n8n, voice AI · ML & vision: PyTorch, scikit-learn, Hugging Face, OpenCV, TensorFlow, NLP · Backend: Python, FastAPI, PostgreSQL, Java/Spring Boot, Node.js · Data: SQL, PySpark, Databricks · MLOps & infra: Kubernetes, Helm, Jenkins, Terraform, Ansible, Prometheus, Grafana, ELK, vLLM, MLflow, Docker, Linux, Git, AWS" />
+
+<br />
 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MazadiaS&show_icons=true&hide_border=true&count_private=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MazadiaS&layout=compact&hide_border=true&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=MazadiaS&hide_border=true&theme=tokyonight)
-
+<sub>Built in Tashkent · if something here is useful to you, ⭐ the repo or say salom on LinkedIn</sub>
 </div>
