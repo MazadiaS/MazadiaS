@@ -23,7 +23,7 @@ whoami:
   open_to:   full-stack AI · ML / MLOps engineering roles
 ```
 
-<img src="assets/pipeline.svg" width="100%" alt="How I build LLM systems: user → router → retriever + tools → grader → answer, with a retry loop" />
+<img src="assets/endtoend.svg" width="100%" alt="End to end — UI, API, agent, models and data, with observability above and the platform below. 88K production calls traced, 65% hidden failure rate exposed, 5 releases gated by evals, 80 engineers mentored and 20+ hired." />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
